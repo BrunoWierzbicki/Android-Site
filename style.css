@@ -1,0 +1,171 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@font-face {
+    font-family:idroid;
+    src: url(fontes/idroid.otf);
+}
+header > h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.301);
+    color: white;
+    font-weight: 100;
+    text-align: center;
+}
+
+header {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: linear-gradient(to bottom, #219254, #116735, #023e1c 25%);
+    background-attachment: fixed;
+    color: white;
+    padding: 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.315);
+    width: 100%;
+}
+
+header > p {
+    text-align: center;
+}
+
+header > a {
+    color: #6aab86;
+    text-decoration: none;
+    text-align: left;
+    padding: 5px;
+}
+
+body {
+    margin: auto;
+    background-color: #e8e7c2;
+    
+}
+
+main {
+    background-color: white;
+    width: 80%;
+    margin: 0px auto;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.219);
+    
+}
+
+p > a {
+    color: #125831;
+    text-decoration: none;
+
+}
+
+
+a.importante {
+    background-color: #85e0ab;
+    padding-left: 5px;
+}
+a.importante::after {
+    content: "🔗";
+    
+}
+
+h1#principal {
+    font-family: 'idroid';
+    font-weight: 100;
+    text-align: left;
+    margin: 0px 0px;
+    padding: 20px;
+}
+
+h2.body {
+    font-family: 'idroid';
+    font-weight: 100;
+    text-align: left;
+    margin: 20px 20px;
+    color: #125831;
+    background-image: linear-gradient(to right, #85e0ab 75%, white);
+    padding: 0px 0px 0px 15px;
+}
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: justify;
+    margin: 20px 20px;
+    text-indent: 30px;
+    
+}
+
+picture {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+picture.video {
+    background-color: #023e1c;
+    margin: auto;
+}
+
+section {
+    background-color: #023e1c;
+}
+
+iframe {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #023e1c;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+div {
+    background-color: #80e2aa;
+    margin: 20px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+div > h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #165c33;
+    color: white;
+    font-size: 1em;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+}
+
+div > p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+div > ul {
+    display: inline-block;
+    list-style-type: none;
+    text-align: left;
+    vertical-align: top;
+}
+
+li::before {
+    content: "✔️";
+}
+
+p.fim {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+footer > p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.7em;
+    background-color: #0a3b25; 
+    color: white;
+    text-align: center;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    width: 100%;
+}
+
+
+
